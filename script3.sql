@@ -1,0 +1,8 @@
+-- Hər departamentdə orta maaş və işçi sayını tap.
+SELECT
+    DEPARTMENT_ID, AVG(SALARY) AS AVG_SALARY,
+    COUNT(*) AS NUM_EMPLOYEES
+FROM
+    HR.EMPLOYEES
+GROUP BY
+    DEPARTMENT_ID;
